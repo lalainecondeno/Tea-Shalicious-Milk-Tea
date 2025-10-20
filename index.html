@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tea Shalicious Milk Tea</title>
+  <link rel="icon" href="logo.jpg" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="logo.jpg" alt="Tea Shalicious Logo" class="logo">
+      <div class="brand-text">
+        <h1>Tea Shalicious Milk Tea</h1>
+        <span class="tagline">Freshly Brewed Happiness in Every Cup</span>
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#choose">Why Choose Us</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<section class="hero-container" id="hero">
+  <div class="hero-logo">
+    <img src="logo.jpg" alt="Tea Shalicious Logo">
+    <div class="hero-text">
+      <h2>Start Your Day with Tea Shalicious</h2>
+      <p>Freshly brewed happiness in every cup. Choose from our best-selling milk tea flavors!</p>
+      <a href="#menu" class="buy-btn">View Menu</a>
+    </div>
+  </div>
+
+  <div class="hero-drinks">
+    <img src="drinks.jpg" alt="Tea Shalicious Drinks">
+  </div>
+</section>
+<section id="about"class="about-section">
+  <div class="about-card">
+    <h2>About Us</h2>
+    <p>Welcome to Tea Shalicious Milk Tea! We create delightful milk tea experiences with fresh ingredients and love in every cup.</p>
+  </div>
+  <div class="values-vision-container">
+    <div class="value-card">
+      <h3>Our Values</h3>
+      <ul>
+        <li><strong>Quality & Consistency:</strong> Every cup meets our highest standards of taste and freshness.</li>
+        <li><strong>Customer Satisfaction:</strong> Your happiness is our top priority in every sip.</li>
+        <li><strong>Eco-Friendly:</strong> We care for the planet by using reusable cups and sustainable practices.</li>
+        <li><strong>Affordability:</strong> Great taste at a budget-friendly price for everyone.</li>
+      </ul>
+    </div>
+    <div class="vision-card">
+      <h3>Our Vision</h3>
+      <p>To become the leading milk tea brand known for quality, creativity, and customer satisfaction.</p>
+    </div>
+  </div>
+</section>
+  <section id="products" class="products">
+    <h2>Our Best Seller Products / Services</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="Classic Milk Tea.jpg" alt="Classic Milk Tea">
+        <h3>Classic Milk Tea</h3>
+        <p>Smooth, creamy, and timeless — the original flavor that started it all.</p>
+      </div>
+      <div class="card">
+        <img src="Cookies n Cream.jpg" alt="Cookies n Cream Milk Tea">
+        <h3>Cookies n Cream Milk Tea</h3>
+        <p>Sip the perfect blend of cookies and cream — indulgent and delightful!</p>
+      </div>
+      <div class="card">
+        <img src="Okinawa Milk Tea.jpg" alt="Okinawa Milk Tea">
+        <h3>Okinawa Milk Tea</h3>
+        <p>Rich brown sugar goodness in every sip. Taste the warmth of Okinawa’s creamy sweetness.</p>
+      </div>
+      <div class="card">
+        <img src="Matcha Milk Tea.png" alt="Matcha Milk Tea">
+        <h3>Matcha Milk Tea</h3>
+        <p>Earthy, vibrant, and oh-so-smooth — a refreshing balance of matcha green tea and creamy milk.</p>
+      </div>
+      <div class="card">
+        <img src="Refreshing Fruit Tea.jpg" alt="Strawberry Fruit Tea">
+        <h3>Strawberry Fruit Tea</h3>
+        <p>Bursting with fruity freshness — each sip is pure sunshine!</p>
+      </div>
+    </div>
+  </section>
+<section id="menu" class="menu">
+  <h2>Our Menu</h2>
+  <p>Choose a category to explore our delicious drinks!</p>
+  <div class="menu-cards">
+    <div class="menu-card">
+      <h3>Milk Tea Series</h3>
+      <p>Classic Milk Tea — ₱79<br>
+         Wintermelon Milk Tea — ₱89<br>
+         Okinawa Milk Tea — ₱89<br>
+         Hokkaido Milk Tea — ₱89<br>
+         Cookies & Cream Milk Tea — ₱99
+      </p>
+    </div>
+
+    <div class="menu-card">
+      <h3>Fruit Tea Series</h3>
+      <p>Strawberry Fruit Tea — ₱89<br>
+         Mango Fruit Tea — ₱89<br>
+         Blueberry Fruit Tea — ₱89<br>
+         Green Apple Fruit Tea — ₱89<br>
+         Lychee Fruit Tea — ₱89
+      </p>
+    </div>
+
+    <div class="menu-card">
+      <h3>Add-Ons</h3>
+      <p>Pearls — ₱10<br>
+         Nata — ₱10<br>
+         Crystal — ₱10<br>
+         Cheese Cream — ₱20<br>
+         Egg Pudding — ₱20
+      </p>
+    </div>
+
+    <div class="menu-card">
+      <h3>Sugar Level</h3>
+      <p>100% Sugar<br>
+         75% Sugar<br>
+         50% Sugar<br>
+         25% Sugar<br>
+         0% Sugar
+      </p>
+    </div>
+  </div>
+</section>
+
+  <script>
+    function showMenu(id) {
+      document.querySelectorAll('.menu-content').forEach(c => c.classList.remove('active'));
+      document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      document.querySelector(`.menu-tab[onclick="showMenu('${id}')"]`).classList.add('active');
+    }
+  </script>
+<section id="choose" class="choose-section">
+  <div class="choose">
+    <h2>Why Choose Us?</h2>
+    <p>
+      Trusted by the community — your go-to spot for daily milk tea happiness.  
+      Affordable prices, premium taste, and cozy vibes keep our customers coming back!
+    </p>
+
+    <ul>
+      <li>Affordable yet high-quality drinks</li>
+      <li>Friendly and welcoming service</li>
+      <li>Wide variety of flavors for every taste</li>
+      <li>Perfect spot for bonding and relaxation</li>
+      <li>Freshly brewed tea leaves and premium ingredients</li>
+    </ul>
+  </div>
+</section>
+
+  <section id="testimonials" class="testimonials">
+    <h2>Customer Testimonials</h2>
+    <blockquote>“Best milktea in Pili! Always fresh and flavorful.” – <strong>Vhec Calubaquib</strong></blockquote>
+    <blockquote>“Affordable yet masarap talaga! Favorite ko yung wintermelon with cream cheese.” – <strong>Elisha Liana</strong></blockquote>
+    <blockquote>“Loyal customer here since 2022! Highly recommended.” – <strong>Loise Ysabelle</strong></blockquote>
+  </section>
+<section id="contact" class="contact" style="background-color: #f6fff6; padding: 60px 0;">
+  <div style="max-width: 1100px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 40px;">
+    
+    <!-- LEFT SIDE: CONTACT INFO -->
+    <div style="flex: 1; min-width: 320px; background-color: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.08); border-left: 6px solid #4f772d;">
+      <h2 style="color: #4f772d;">Contact Us</h2>
+      <p style="font-size: 1.1rem;">
+        Freshly Brewed Happiness in Every Cup — only at <b>Tea Shalicious!</b>
+      </p>
+
+      <ul style="list-style: none; padding: 0; margin: 25px 0;">
+        <li style="margin: 14px 0; display: flex; align-items: center;">
+          <img src="pin.png" alt="Location" style="width:26px; height:26px; margin-right:10px;">
+          <span><strong>Address:</strong> Kiko, Camarin, Pili Street, Caloocan City</span>
+        </li>
+
+        <li style="margin: 14px 0; display: flex; align-items: center;">
+          <a href="https://www.facebook.com/share/1Zsjfkpp9f/?mibextid=wwXIfr" target="_blank" style="text-decoration: none; color: #333; display: flex; align-items: center;">
+            <img src="facebook.png" alt="Facebook" style="width:26px; height:26px; margin-right:10px;">
+            <span><strong>Facebook:</strong> Tea Shalicious Milk Tea</span>
+          </a>
+        </li>
+
+        <li style="margin: 14px 0; display: flex; align-items: center;">
+          <a href="https://www.facebook.com/share/1BuU2tsJwt/" target="_blank" style="text-decoration: none; color: #333; display: flex; align-items: center;">
+            <img src="facebook.png" alt="Facebook" style="width:26px; height:26px; margin-right:10px;">
+            <span><strong>Facebook:</strong> Jhermaigne Galvez</span>
+          </a>
+        </li>
+
+        <li style="margin: 14px 0; display: flex; align-items: center;">
+          <a href="https://www.instagram.com/glvez_jean?igsh=bnU4ZTUzZmZ6OG5h" target="_blank" style="text-decoration: none; color: #333; display: flex; align-items: center;">
+            <img src="instagram.png" alt="Instagram" style="width:26px; height:26px; margin-right:10px;">
+            <span><strong>Instagram:</strong> glvez_jean</span>
+          </a>
+        </li>
+
+        <li style="margin: 14px 0; display: flex; align-items: center;">
+          <a href="mailto:jhermaignegalvez05@gmail.com" target="_blank" style="text-decoration: none; color: #333; display: flex; align-items: center;">
+            <img src="email.png" alt="Email" style="width:26px; height:26px; margin-right:10px;">
+            <span><strong>Email:</strong> jhermaignegalvez05@gmail.com</span>
+          </a>
+        </li>
+      </ul>
+
+      <a href="https://www.facebook.com/share/1Zsjfkpp9f/?mibextid=wwXIfr"
+         class="btn"
+         style="display: inline-block; background-color: #4f772d; color: white; padding: 12px 25px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: 0.3s;">
+         Drop Us a Line
+      </a>
+    </div>
+
+    <!-- RIGHT SIDE: MESSAGE FORM -->
+    <div style="flex: 1; min-width: 320px; background-color: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); border-right: 6px solid #4f772d;">
+      <h2 style="color: #4f772d; text-align: center; margin-bottom: 20px;">Send Us a Message</h2>
+      <form action="#" method="post">
+        <div style="margin-bottom: 15px;">
+          <label for="name" style="display: block; font-weight: bold; color: #2d2d2d; margin-bottom: 5px;">Your Name</label>
+          <input type="text" id="name" name="name" required
+            style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; background-color: #f9fff9;">
+        </div>
+
+        <div style="margin-bottom: 15px;">
+          <label for="email" style="display: block; font-weight: bold; color: #2d2d2d; margin-bottom: 5px;">Your Email</label>
+          <input type="email" id="email" name="email" required
+            style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; background-color: #f9fff9;">
+        </div>
+
+        <div style="margin-bottom: 20px;">
+          <label for="message" style="display: block; font-weight: bold; color: #2d2d2d; margin-bottom: 5px;">Your Message</label>
+          <textarea id="message" name="message" rows="5" required
+            style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; background-color: #f9fff9;"></textarea>
+        </div>
+
+        <button type="submit"
+          style="width: 100%; background-color: #4f772d; color: white; padding: 12px; border: none; border-radius: 8px; font-size: 1rem; cursor: pointer; transition: 0.3s;">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+  <footer>
+    <p>© 2025 Tea Shalicious Milk Tea. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+
+    const sections = document.querySelectorAll('section');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+
+          const children = entry.target.querySelectorAll('p, h2, h3, h4, h5, h6, span, a');
+          children.forEach((el, index) => {
+            el.style.transitionDelay = `${index * 0.2}s`;
+          });
+        }
+      });
+    }, { threshold: 0.2 });
+
+    sections.forEach(section => observer.observe(section));
+  </script>
+</body>
+</html>
